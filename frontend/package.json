@@ -46,7 +46,7 @@
     ]
   },
   "devDependencies": {
-    "react-loading": "^2.0.3",
+    "react-loading": "^3.0.0",
     "react-video-thumbnail": "^0.1.3"
   }
 }
